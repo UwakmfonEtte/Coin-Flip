@@ -1,0 +1,18 @@
+{
+  "network": "Arc Testnet",
+  "chainId": 5042002,
+  "contractAddress": "0x7361187A57A8A4995c03499E917DCbe99AEec1E6",
+  "usdcAddress": "0x3600000000000000000000000000000000000000",
+  "deployer": "0x1d655E6440B64EC9b6284FcF938cbE9915d8d0e3",
+  "owner": "0x1d655E6440B64EC9b6284FcF938cbE9915d8d0e3",
+  "settings": {
+    "minBet": "1.0 USDC",
+    "maxBet": "30.0 USDC",
+    "houseEdge": "3.50%",
+    "payoutMultiplier": "2.00x",
+    "actualPayout": "1.93x"
+  },
+  "blockExplorer": "https://testnet.arcscan.net/address/0x7361187A57A8A4995c03499E917DCbe99AEec1E6",
+  "deploymentDate": "2025-11-02T23:11:53.593Z",
+  "timestamp": 1762125113
+}
